@@ -1,0 +1,7 @@
+# VectorShift Pipeline Backend — Dependencies
+# Install with:  pip install -r requirements.txt
+# Run with:      uvicorn main:app --reload
+
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
